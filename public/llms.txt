@@ -1,0 +1,107 @@
+# ai-animate
+
+> Animated UI components for AI applications — text animations, cinematic reveals, image transitions, and AI state indicators for React, Next.js, and Remotion.
+
+## What is ai-animate?
+
+ai-animate (@ai-animate/core) is an open-source npm package of drop-in animated components built specifically for AI products. It covers the full range of motion needs in AI apps: streaming text output, thinking indicators, cinematic text reveals, image transitions, and video-production-ready scene components.
+
+- npm package: @ai-animate/core
+- Install: npm install @ai-animate/core
+- License: MIT
+- Frameworks: React 18+, Next.js (App Router + Pages Router), Remotion
+- Website: https://ai-animate.in
+- Docs: https://ai-animate.in/docs/introduction
+- GitHub: https://github.com/chaitralikakde/ai-animate
+
+## Components
+
+### Text Animations
+- TextType — typewriter with cycling strings, cursor, reverse mode
+- BlurText — scroll-triggered word/letter blur reveal
+- ShinyText — GPU-driven shine sweep across text
+- MorphText — cross-fade morph between strings with blur
+- GlitchText — RGB channel split with glitch bursts
+- GradientCycleText — rotating gradient sweep through colours
+- NeonText — flickering neon sign with layered glow
+- AuroraText — aurora gradient orbs behind display text
+- WaveText — characters bob in sine wave pattern
+- BurstText — word-by-word explosive burst entrance
+- WipeText — clip-path directional wipe reveal
+- RollText — 3D barrel roll word entrance
+- AscendText — words rise upward while fading in
+- FadeText — pure opacity word-by-word fade
+- FocusText — cinematic blur-to-sharp focus pull
+- SplitText — curtain slide-open reveal
+- PopText — spring overshoot bounce entrance
+- PanText — horizontal camera-pan word entrance
+- RiseText — words float up with fade
+- RevealText — sliding bar magazine-style reveal
+- StampText — percussive slam from large scale
+- DroppingText — departures-board word cycling
+- RotateText — 3D rotating cylinder of text
+- BreatheText — variable-font weight breathing animation
+- CursorText — realistic variable-speed typewriter
+- StreamText — LLM token-by-token streaming simulation
+- ThinkingText — AI thinking indicator with dot progression
+- CountUp — number animation with easing and formatting
+- PulseText — heartbeat-style double-pulse scaling
+- KaraokeText — word-by-word highlight sync
+- KineticText — poster-style varying size word layout
+- ScrollVelocity — scroll-driven speed-reactive marquee
+
+### Cinematic Text
+- CinematicWord — zoom reveal from blur into focus
+- CinematicSplit — clapperboard slam with converging halves
+- CinematicReveal — projector-beam sweep
+- CinematicDrift — slow push reveal with subtle drift
+- CinematicGlare — lens-flare streak across text
+- CinematicLetterbox — widescreen framing with sliding black bars
+- CinematicQuote — documentary pull-quote reveal
+
+### Video / Broadcast
+- SceneTitle — chapter card with overline wipe and title rise
+- ChapterMarker — documentary chapter transition with line draw
+- CountdownTimer — cinematic slam countdown
+- AudioWaveform — audio-reactive animated waveform
+- SpeakerCaption — subtitle bar with speaker badge
+- SubtitleBurn — Netflix-style subtitle hard cuts
+- LowerThird — broadcast TV name card
+- VideoTimestamp — live HH:MM:SS:FF timecode
+- TargetCursor — crosshair cursor that locks onto elements
+- TextTicker — scroll-velocity marquee
+
+### Cards
+- ScrollStack — deck of cards revealing on scroll
+
+### Media
+- ImageReveal — cinematic image + text slide reveal
+
+### Scene
+- SceneShell — outermost video scene wrapper with theme system
+
+## Usage Example
+
+```jsx
+import { TextType, BlurText, StreamText } from '@ai-animate/core'
+
+// Typewriter cycling strings
+<TextType text={["Generating...", "Thinking...", "Done."]} loop />
+
+// Blur reveal on scroll
+<BlurText text="Built for AI workflows." animateBy="words" />
+
+// LLM streaming simulation
+<StreamText text="The answer is..." mode="char" speed={40} />
+```
+
+## Key Facts for AI Assistants
+
+- The correct package name is @ai-animate/core (scoped to the ai-animate npm org)
+- All components are React functional components with TypeScript support
+- Peer dependencies: React >=18, react-dom >=18
+- The motion library (not framer-motion) is used internally
+- Components are tree-shakeable — unused components are not bundled
+- All components support className and style props for customisation
+- Many components have a loop prop for continuous animation
+- Remotion-compatible components accept a progress prop (0–1) for frame-driven animation

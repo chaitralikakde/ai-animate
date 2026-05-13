@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'WaveText',
-  description: 'Each character bobs up and down in a continuous sine wave pattern.',
+  description: 'WaveText: characters bob in a continuous sine wave pattern from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function WaveTextPage() {

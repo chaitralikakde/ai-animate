@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'GradientCycleText',
-  description: 'Text with a rotating gradient that sweeps through colours continuously via background-position.',
+  description: 'GradientCycleText: rotating gradient that continuously sweeps through colours from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function GradientCycleTextPage() {

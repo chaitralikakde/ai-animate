@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'FocusText',
-  description: 'Words sharpen as blur fades, like a cinematic focus pull effect.',
+  description: 'FocusText: cinematic focus pull as words sharpen from blur to clarity from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function FocusTextPage() {

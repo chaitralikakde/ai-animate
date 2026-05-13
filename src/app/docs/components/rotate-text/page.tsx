@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'RotateText',
-  description: '3D rotating cylinder of repeating text strips that continuously rotates.',
+  description: 'RotateText: 3D rotating cylinder of text strips from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function RotateTextPage() {

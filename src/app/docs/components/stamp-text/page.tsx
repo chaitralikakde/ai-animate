@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'StampText',
-  description: 'Text slams in from large scale with percussive impact.',
+  description: 'StampText: text slams in from large scale with percussive impact from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function StampTextPage() {

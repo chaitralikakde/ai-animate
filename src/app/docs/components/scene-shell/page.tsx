@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'SceneShell',
-  description: 'Outermost wrapper for every scene in a video composition with theme-driven background and layout.',
+  description: 'SceneShell: outermost wrapper for video scenes with theme-driven background and layout from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function SceneShellPage() {

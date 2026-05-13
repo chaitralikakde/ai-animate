@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'TextTicker',
-  description: 'Scroll-velocity marquee for single or multiple text rows with optional frame-driven mode for Remotion.',
+  description: 'TextTicker: scroll-velocity marquee for single or multiple text rows from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function TextTickerPage() {

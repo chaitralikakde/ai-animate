@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'GlitchText',
-  description: 'RGB channel split with random flicker and glitch bursts for a chaotic distortion effect.',
+  description: 'GlitchText: RGB channel split with random flicker and glitch bursts from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function GlitchTextPage() {

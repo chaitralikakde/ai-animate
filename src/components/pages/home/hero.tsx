@@ -42,7 +42,7 @@ export function Hero() {
           <span className="text-foreground">npm install @ai-animate/core</span>
         </div>
         <Link
-          href="https://github.com/agents-ui/agents-ui"
+          href="https://github.com/chaitralikakde/ai-animate"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-lg border border-border px-4 py-2.5 text-sm text-muted-foreground transition-colors hover:text-foreground"

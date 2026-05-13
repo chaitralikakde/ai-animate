@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'ImageReveal',
-  description: 'Cinematic image and text reveal with image sliding from bottom-right and text from right.',
+  description: 'ImageReveal: cinematic image and text reveal with slide animation from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function ImageRevealPage() {

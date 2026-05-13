@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'FadeText',
-  description: 'Pure opacity fade — ultra clean word-by-word revelation.',
+  description: 'FadeText: ultra clean word-by-word opacity fade revelation from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function FadeTextPage() {

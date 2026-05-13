@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'RollText',
-  description: 'Word-by-word 3D barrel roll entrance with words rotating around the X axis.',
+  description: 'RollText: word-by-word 3D barrel roll entrance animation from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function RollTextPage() {

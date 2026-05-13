@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'MorphText',
-  description: 'Smoothly crossfade between words with blur in and out effect.',
+  description: 'MorphText: smooth crossfade morph between words with blur in and out from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function MorphTextPage() {

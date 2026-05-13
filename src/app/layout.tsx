@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   },
   description:
     'Animated frontend components for AI applications. Drop-in text animations, image reveals, and motion primitives for React, Next.js, and Remotion.',
-  metadataBase: new URL('https://agents-ui.in'),
+  metadataBase: new URL('https://ai-animate.in'),
   keywords: [
     'animated components for AI apps',
     'react animation components AI',
@@ -28,15 +28,28 @@ export const metadata: Metadata = {
     title: 'ai-animate: Animated UI components for AI apps',
     description:
       'Animated frontend components for AI applications. Drop-in text animations, image reveals, and motion primitives for React, Next.js, and Remotion.',
-    url: 'https://agents-ui.in',
+    url: 'https://ai-animate.in',
     siteName: 'ai-animate',
     type: 'website',
+    images: [
+      {
+        url: '/og.png',
+        width: 1200,
+        height: 630,
+        alt: 'ai-animate — Animated UI components for AI apps',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'ai-animate: Animated UI components for AI apps',
     description:
       'Animated frontend components for AI applications. Drop-in text animations, image reveals, and motion primitives for React, Next.js, and Remotion.',
+    images: ['/og.png'],
+  },
+  icons: {
+    icon: '/favicon-32.png',
+    apple: '/apple-touch-icon.png',
   },
   robots: {
     index: true,
@@ -51,9 +64,9 @@ const jsonLd = {
     {
       '@type': 'Organization',
       name: 'ai-animate',
-      url: 'https://agents-ui.in',
+      url: 'https://ai-animate.in',
       sameAs: [
-        'https://github.com/agents-ui/agents-ui',
+        'https://github.com/chaitralikakde/ai-animate',
         'https://twitter.com/agentsui',
         'https://www.npmjs.com/package/@ai-animate/core',
       ],
@@ -65,7 +78,7 @@ const jsonLd = {
       operatingSystem: 'Any',
       description:
         'Animated frontend components for AI applications. Drop-in text animations, image reveals, and motion primitives for React, Next.js, and Remotion.',
-      url: 'https://agents-ui.in',
+      url: 'https://ai-animate.in',
       offers: {
         '@type': 'Offer',
         price: '0',

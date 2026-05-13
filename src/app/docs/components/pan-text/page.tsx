@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'PanText',
-  description: 'Words slide in horizontally like a camera pan across text.',
+  description: 'PanText: words slide in horizontally like a camera pan from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function PanTextPage() {

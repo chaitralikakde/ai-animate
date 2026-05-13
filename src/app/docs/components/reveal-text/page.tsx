@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'RevealText',
-  description: 'Text revealed as a solid bar slides away, magazine-style reveal.',
+  description: 'RevealText: solid bar slides away for magazine-style text reveal from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function RevealTextPage() {

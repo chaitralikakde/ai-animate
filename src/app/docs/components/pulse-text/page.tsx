@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'PulseText',
-  description: 'Gentle heartbeat-style scaling animation with double-pulse rhythm.',
+  description: 'PulseText: gentle heartbeat-style double-pulse scaling animation from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function PulseTextPage() {

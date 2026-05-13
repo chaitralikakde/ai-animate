@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'TargetCursor',
-  description: 'Crosshair cursor that locks onto target elements with spinning corners.',
+  description: 'TargetCursor: crosshair cursor that locks onto target elements with spinning corners from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function TargetCursorPage() {

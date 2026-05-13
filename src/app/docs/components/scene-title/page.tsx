@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'SceneTitle',
-  description: 'Two-line Netflix and YouTube chapter card with overline wipe and title rise.',
+  description: 'SceneTitle: two-line chapter card with overline wipe and title rise from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function SceneTitlePage() {

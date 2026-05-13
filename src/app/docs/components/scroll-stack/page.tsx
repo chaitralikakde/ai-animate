@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'ScrollStack',
-  description: 'Cards that stack on top of each other like a deck, revealing one at a time as you scroll.',
+  description: 'ScrollStack: cards that stack like a deck revealing one at a time on scroll from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function ScrollStackPage() {

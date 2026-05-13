@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'CountUp',
-  description: 'Number animates smoothly from a start value to a target value with easing and formatting.',
+  description: 'CountUp: number animation from start to target value with easing and formatting from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function CountUpPage() {

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'ThinkingText',
-  description: 'AI thinking and processing indicator with animated dot progression cycling through phrases.',
+  description: 'ThinkingText: AI thinking indicator with animated dot progression from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function ThinkingTextPage() {

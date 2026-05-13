@@ -8,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
         allow: '/',
       },
     ],
-    sitemap: 'https://agents-ui.in/sitemap.xml',
+    sitemap: 'https://ai-animate.in/sitemap.xml',
   };
 }

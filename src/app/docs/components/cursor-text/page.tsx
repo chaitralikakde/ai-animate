@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'CursorText',
-  description: 'Typewriter effect with realistic variable-speed typing and optional pause markers.',
+  description: 'CursorText: typewriter effect with realistic variable-speed typing from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function CursorTextPage() {

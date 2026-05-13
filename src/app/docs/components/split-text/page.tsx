@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'SplitText',
-  description: 'Words reveal as if curtains slide open from centre with a scaleX animation.',
+  description: 'SplitText: words reveal as curtains slide open from centre with scaleX from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function SplitTextPage() {

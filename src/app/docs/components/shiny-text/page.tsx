@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'ShinyText',
-  description: 'Animated shine and mirror-glaze effect with gradient sweep and optional letter bulge.',
+  description: 'ShinyText: GPU-driven shine sweep with gradient glaze effect from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function ShinyTextPage() {

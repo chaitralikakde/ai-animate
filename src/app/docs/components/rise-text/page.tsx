@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'RiseText',
-  description: 'Words float up gently with fade for an ethereal, uplifting entrance.',
+  description: 'RiseText: words float up gently with fade for ethereal entrance from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function RiseTextPage() {

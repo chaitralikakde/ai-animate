@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'KaraokeText',
-  description: 'Word-by-word highlight sync for lyrics and transcripts with active word glow.',
+  description: 'KaraokeText: word-by-word highlight sync for lyrics and transcripts from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function KaraokeTextPage() {

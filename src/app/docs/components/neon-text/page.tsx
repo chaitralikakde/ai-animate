@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'NeonText',
-  description: 'Flickering neon sign effect with layered glow and power-on sequence.',
+  description: 'NeonText: flickering neon sign effect with layered glow and power-on sequence from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function NeonTextPage() {

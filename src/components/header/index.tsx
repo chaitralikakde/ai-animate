@@ -50,7 +50,7 @@ export function Header() {
           {/* Right */}
           <div className="flex items-center gap-3">
             <Link
-              href="https://github.com/agents-ui/agents-ui"
+              href="https://github.com/chaitralikakde/ai-animate"
               target="_blank"
               rel="noopener noreferrer"
               className="rounded border border-border px-3 py-1.5 text-xs text-muted-foreground transition-colors hover:text-foreground"

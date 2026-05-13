@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'LowerThird',
-  description: 'Broadcast TV lower-third name card with name, title, and accent bar.',
+  description: 'LowerThird: broadcast TV lower-third name card with accent bar from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function LowerThirdPage() {

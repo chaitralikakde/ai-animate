@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'SubtitleBurn',
-  description: 'Hardcoded Netflix-style subtitle burn-in with hard cuts between lines.',
+  description: 'SubtitleBurn: Netflix-style subtitle burn-in with hard cuts between lines from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function SubtitleBurnPage() {

@@ -15,7 +15,7 @@ export const MENUS = {
         icon: 'twitter',
       },
       {
-        href: 'https://github.com/agents-ui/agents-ui',
+        href: 'https://github.com/chaitralikakde/ai-animate',
         label: 'Follow us on GitHub',
         icon: 'github',
       },

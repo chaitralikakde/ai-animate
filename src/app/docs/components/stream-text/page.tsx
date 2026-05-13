@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'StreamText',
-  description: 'Simulates LLM token-by-token streaming output with character or word-by-word display.',
+  description: 'StreamText: LLM token-by-token streaming output simulation from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function StreamTextPage() {

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'CinematicSplit',
-  description: 'Clapperboard slam reveal with top and bottom halves converging on impact.',
+  description: 'CinematicSplit: clapperboard slam reveal with converging top and bottom halves from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function CinematicSplitPage() {

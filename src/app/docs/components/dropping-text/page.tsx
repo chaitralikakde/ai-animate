@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'DroppingText',
-  description: 'Smooth inline word-cycling with slide-up animation for a departures board effect.',
+  description: 'DroppingText: smooth inline word-cycling with departures-board slide-up from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function DroppingTextPage() {

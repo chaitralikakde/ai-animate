@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'ScrollVelocity',
-  description: 'Scroll-driven marquee that speeds up or slows down based on page scroll velocity.',
+  description: 'ScrollVelocity: scroll-driven marquee that speeds up based on page scroll from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function ScrollVelocityPage() {

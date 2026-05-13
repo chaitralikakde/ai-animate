@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'CountdownTimer',
-  description: 'Cinematic slam countdown (5, 4, 3, 2, 1) with impact flash animation.',
+  description: 'CountdownTimer: cinematic slam countdown with impact flash animation from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function CountdownTimerPage() {

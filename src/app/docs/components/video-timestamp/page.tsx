@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'VideoTimestamp',
-  description: 'Live timecode display counting up in HH:MM:SS:FF format.',
+  description: 'VideoTimestamp: live timecode display counting up in HH:MM:SS:FF format from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function VideoTimestampPage() {

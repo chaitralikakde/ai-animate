@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'WipeText',
-  description: 'Word-by-word clip-path wipe reveal with directional sweep animation.',
+  description: 'WipeText: clip-path directional wipe reveal animation from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function WipeTextPage() {

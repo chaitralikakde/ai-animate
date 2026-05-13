@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'PopText',
-  description: 'Words pop in with spring overshoot for a bouncy, energetic entrance.',
+  description: 'PopText: words pop in with spring overshoot for bouncy entrance from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function PopTextPage() {

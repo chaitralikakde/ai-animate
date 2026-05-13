@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'KineticText',
-  description: 'Dynamic poster-style layout with words at varying sizes and positions rising in.',
+  description: 'KineticText: dynamic poster-style layout with words at varying sizes from @ai-animate/core. Works with React, Next.js, and Remotion.',
 };
 
 export default function KineticTextPage() {
